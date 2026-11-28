@@ -18,7 +18,8 @@ I build deterministic guardrails for autonomous systems—anchoring AI models, m
 ### 🧠 3. AI Governance & Sensory Verification
 * **[Cyber-Socialism-Governance-for-Autonomous-Agents](https://github.com)** — Zero-trust multi-agent orchestrator enforcing AM-GM token quotas, ephemeral memory wiping, and a non-LLM Shannon Entropy Kill-Switch.
 * **[Veritas-Perception-AI](https://github.com)** — Direct visual verification pipeline utilizing 2D FFT spectral analysis and Laplacian edge consistency to detect synthetic media without text-level prompt injection risks.
-* **[socratic-study-agent](https://github.com)** — Stateful trilingual educational agent built with Python, LangChain, LangGraph, and SQLite.
+* **[AI-Infra-Security-Auditor](https://github.com/binxixi23/AI-Infra-Security-Auditor)** — Zero-dependency Static Application Security Testing (SAST) & Mathematical Risk Scoring engine combining Python AST Boundary Taint Tracking with geometric invariants (Pythagoras, Cauchy–Schwarz, AM–GM, Jensen Entropy) to audit open-source AI/ML frameworks (`LlamaIndex`, `Open WebUI`).
+
 
 ---
 
